@@ -12,7 +12,7 @@ window.WORKSHOP_CONFIG = {
     appId: "1:112717693398:web:3884457ea0f4ab65b0a477"
   },
   // A new name gives a clean room, e.g. "cio-roundtable-dec".
-  sessionId: "cio-roundtable-v2",
+  sessionId: "cio-roundtable-dec14",
   // Facilitator PIN for #host on the standalone version. Inside Claude, only you (the owner/editors) see the controls.
   hostPin: "138136",
   // The link the QR code opens. Leave empty to use this page's own address.
@@ -21,10 +21,6 @@ window.WORKSHOP_CONFIG = {
   subtitle: "Finding your next AI & automation win",
   hostedBy: "Hosted by Redington with SapphireUno, MYSTiQUE AI and Qumulo",
   currency: "AED",
-  // The pulse poll groups its topics under the speaker who covers them. Edit the wording freely.
-  speakers: [
-    { name: "SapphireUno", area: "Procure-to-pay & healthcare", topics: ["Invoices and approvals done by hand", "Claims and patient paperwork", "Vendor onboarding and compliance checks"] },
-    { name: "MYSTiQUE AI", area: "Logistics & supply chain", topics: ["No live view from order to delivery", "Stock-outs and demand planning", "Proof of delivery and customs paperwork"] },
-    { name: "Qumulo", area: "Data & infrastructure", topics: ["Data scattered across systems", "Storage growing faster than budget", "Data not ready for AI"] }
-  ]
+  // Short options for the pulse poll and the leak hunt, in this order. Leave empty to use the built-in list for today's room.
+  pollOptions: []
 };
